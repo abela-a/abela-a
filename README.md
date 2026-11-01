@@ -65,21 +65,21 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                701709 commits      ████████░░░░░░░░░░░░░░░░░   32.68 % 
-🌆 Daytime                1176306 commits     ██████████████░░░░░░░░░░░   54.78 % 
-🌃 Evening                250120 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-🌙 Night                  19386 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+🌞 Morning                702430 commits      ████████░░░░░░░░░░░░░░░░░   32.68 % 
+🌆 Daytime                1177372 commits     ██████████████░░░░░░░░░░░   54.77 % 
+🌃 Evening                250354 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+🌙 Night                  19401 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   420643 commits      █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
-Tuesday                  452823 commits      █████░░░░░░░░░░░░░░░░░░░░   21.09 % 
-Wednesday                406382 commits      █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
-Thursday                 397686 commits      █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
-Friday                   371444 commits      ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
-Saturday                 54453 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
-Sunday                   44090 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
+Monday                   421066 commits      █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+Tuesday                  453222 commits      █████░░░░░░░░░░░░░░░░░░░░   21.08 % 
+Wednesday                406763 commits      █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
+Thursday                 398116 commits      █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Friday                   371781 commits      ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
+Saturday                 54493 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+Sunday                   44116 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
 ```
 
 
@@ -89,48 +89,48 @@ Sunday                   44090 commits       █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-TypeScript               9 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   33.09 % 
-Markdown                 8 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   28.64 % 
-Astro                    3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-JSON                     1 hr 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
-JavaScript               1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+Markdown                 7 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.13 % 
+TypeScript               6 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   25.88 % 
+Astro                    2 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
+JavaScript               1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+JSON                     1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
 
 🔥 Editors: 
-Claude Code              28 hrs 32 mins      ████████████████████████░   94.48 % 
-VS Code                  1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+Claude Code              22 hrs 2 mins       ███████████████████████░░   92.98 % 
+VS Code                  1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
 
 🐱‍💻 Projects: 
-tasknest-maupergi        9 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   32.19 % 
-tasknest-safar-amanah    9 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   30.98 % 
-abela-brain              3 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
-syncmed-self-assessment  3 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-medica-app               1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+tasknest-maupergi        9 hrs 43 mins       ██████████░░░░░░░░░░░░░░░   41.03 % 
+abela-brain              3 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+tasknest-safar-amanah    3 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+syncmed-self-assessment  3 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
+medica-app               1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
 
 💻 Operating System: 
-Windows                  30 hrs 13 mins      █████████████████████████   100.00 % 
+Windows                  23 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 11 mins (96.59%)
+⏱ AI Coding Time: 22 hrs 41 mins (95.68%)
 
-✍️ 22,766 lines written by AI, 86 lines written by hand (99.62% AI-written)
+✍️ 17,916 lines written by AI, 86 lines written by hand (99.52% AI-written)
 
-🔤 17,398,005 Input Tokens, 3,474,115 Output Tokens
+🔤 15,135,294 Input Tokens, 2,856,375 Output Tokens
 
-💵 $494.12 Estimated AI Cost This Week
+💵 $348.65 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 233 AI Prompts
+🧠 33 AI Sessions, 194 AI Prompts
 
-Opus                     14,496 lines        ███████████████░░░░░░░░░░   60.33 % 
-Sonnet                   9,532 lines         ██████████░░░░░░░░░░░░░░░   39.67 % 
+Opus                     10,197 lines        █████████████░░░░░░░░░░░░   53.24 % 
+Sonnet                   8,955 lines         ████████████░░░░░░░░░░░░░   46.76 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.62% of written lines came from AI
-📚 Verbose Prompter — average 1,543 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.42% of changed lines were hand-edited
+🤖 AI-Driven — 99.52% of written lines came from AI
+📚 Verbose Prompter — average 1,635 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.52% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
