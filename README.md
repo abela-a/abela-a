@@ -67,7 +67,7 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 ```text
 🌞 Morning                702430 commits      ████████░░░░░░░░░░░░░░░░░   32.68 % 
 🌆 Daytime                1177372 commits     ██████████████░░░░░░░░░░░   54.77 % 
-🌃 Evening                250354 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+🌃 Evening                250360 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
 🌙 Night                  19401 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
@@ -79,7 +79,7 @@ Wednesday                406763 commits      █████░░░░░░�
 Thursday                 398116 commits      █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
 Friday                   371781 commits      ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
 Saturday                 54493 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
-Sunday                   44116 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
+Sunday                   44122 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
 ```
 
 
@@ -133,14 +133,14 @@ Sonnet                   8,955 lines         ███████████�
 🚀 High AI Trust — 0.52% of changed lines were hand-edited
 ```
 
-**I Mostly Code in JavaScript** 
+**I Mostly Code in TypeScript** 
 
 ```text
-JavaScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
-TypeScript               13 repos            ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
-PHP                      13 repos            ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
-Blade                    9 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+TypeScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+JavaScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+PHP                      13 repos            ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
+Blade                    9 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
 ```
 
 
