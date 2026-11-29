@@ -60,28 +60,7 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 ### Dev Logs
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-262%20hrs%201%20min-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                702430 commits      ████████░░░░░░░░░░░░░░░░░   32.68 % 
-🌆 Daytime                1177372 commits     ██████████████░░░░░░░░░░░   54.77 % 
-🌃 Evening                250360 commits      ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-🌙 Night                  19401 commits       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   421066 commits      █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
-Tuesday                  453222 commits      █████░░░░░░░░░░░░░░░░░░░░   21.08 % 
-Wednesday                406763 commits      █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
-Thursday                 398116 commits      █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
-Friday                   371781 commits      ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
-Saturday                 54493 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
-Sunday                   44122 commits       █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
-```
-
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-324%20hrs%2056%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -89,58 +68,60 @@ Sunday                   44122 commits       █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 7 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.13 % 
-TypeScript               6 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   25.88 % 
-Astro                    2 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
-JavaScript               1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
-JSON                     1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
+TypeScript               4 hrs 44 mins       ████████░░░░░░░░░░░░░░░░░   30.06 % 
+JavaScript               2 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
+Markdown                 2 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
+Python                   1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
+Other                    1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
 
 🔥 Editors: 
-Claude Code              22 hrs 2 mins       ███████████████████████░░   92.98 % 
-VS Code                  1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
+Claude Code              12 hrs 59 mins      █████████████████████░░░░   82.30 % 
+Antigravity IDE          2 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
+VS Code                  21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 
 🐱‍💻 Projects: 
-tasknest-maupergi        9 hrs 43 mins       ██████████░░░░░░░░░░░░░░░   41.03 % 
-abela-brain              3 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
-tasknest-safar-amanah    3 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-syncmed-self-assessment  3 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
-medica-app               1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
+oxytechid-crm            2 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
+nexus                    2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
+tasknest-heathcare-facili2 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
+syncmed-frontend         2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+oxytechid-landing-page   1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.31 % 
 
 💻 Operating System: 
-Windows                  23 hrs 42 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 33 mins      ████████████████████░░░░░   79.55 % 
+WSL                      3 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 41 mins (95.68%)
+⏱ AI Coding Time: 13 hrs 23 mins (84.85%)
 
-✍️ 17,916 lines written by AI, 86 lines written by hand (99.52% AI-written)
+✍️ 65,434 lines written by AI, 22 lines written by hand (99.97% AI-written)
 
-🔤 15,135,294 Input Tokens, 2,856,375 Output Tokens
+🔤 9,281,596 Input Tokens, 3,001,515 Output Tokens
 
-💵 $348.65 Estimated AI Cost This Week
+💵 $173.72 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 194 AI Prompts
+🧠 27 AI Sessions, 101 AI Prompts
 
-Opus                     10,197 lines        █████████████░░░░░░░░░░░░   53.24 % 
-Sonnet                   8,955 lines         ████████████░░░░░░░░░░░░░   46.76 % 
+Opus                     65,948 lines        █████████████████████████   100.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.52% of written lines came from AI
-📚 Verbose Prompter — average 1,635 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.52% of changed lines were hand-edited
+🤖 AI-Driven — 99.97% of written lines came from AI
+📚 Verbose Prompter — average 2,083 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.13% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-JavaScript               14 repos            ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-PHP                      13 repos            ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
-Blade                    9 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+TypeScript               15 repos            ███████░░░░░░░░░░░░░░░░░░   27.27 % 
+JavaScript               15 repos            ███████░░░░░░░░░░░░░░░░░░   27.27 % 
+PHP                      13 repos            ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
+PowerShell               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+Shell                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 ```
 
 
