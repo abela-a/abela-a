@@ -68,50 +68,51 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-TypeScript               5 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   27.96 % 
-Markdown                 4 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   19.93 % 
-JavaScript               3 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
-Python                   1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
-Other                    1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
+TypeScript               5 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   26.85 % 
+Markdown                 4 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.09 % 
+JavaScript               2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+Other                    1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
+Python                   1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 15 mins      █████████████████████░░░░   84.64 % 
-Antigravity IDE          2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
-VS Code                  41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Claude Code              19 hrs 43 mins      ████████████████████████░   95.81 % 
+VS Code                  50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
+Antigravity IDE          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 🐱‍💻 Projects: 
-nexus                    4 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-oxytechid-crm            2 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
-tasknest-heathcare-facili2 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
-syncmed-frontend         2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-oxytechid-landing-page   1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
+nexus                    5 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   26.28 % 
+dogame-absent            3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+oxytechid-crm            2 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+tasknest-heathcare-facili2 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
+oxytechid-landing-page   1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
 
 💻 Operating System: 
-Windows                  16 hrs 13 mins      ████████████████████░░░░░   79.60 % 
-WSL                      4 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
+Windows                  16 hrs 14 mins      ████████████████████░░░░░   78.95 % 
+WSL                      4 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 55 mins (87.9%)
+⏱ AI Coding Time: 20 hrs 22 mins (99.02%)
 
-✍️ 71,800 lines written by AI, 24 lines written by hand (99.97% AI-written)
+✍️ 73,927 lines written by AI, 6 lines written by hand (99.99% AI-written)
 
-🔤 10,947,400 Input Tokens, 3,470,766 Output Tokens
+🔤 12,603,664 Input Tokens, 3,621,931 Output Tokens
 
-💵 $204.69 Estimated AI Cost This Week
+💵 $226.65 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 145 AI Prompts
+🧠 38 AI Sessions, 179 AI Prompts
 
-Opus                     72,410 lines        █████████████████████████   100.00 % 
+Opus                     75,190 lines        █████████████████████████   100.00 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.97% of written lines came from AI
-📄 Detailed Prompter — average 1,480 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.13% of changed lines were hand-edited
+🤖 AI-Driven — 99.99% of written lines came from AI
+📄 Detailed Prompter — average 881 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
