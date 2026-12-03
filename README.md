@@ -60,7 +60,7 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 ### Dev Logs
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-334%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-341%20hrs%2044%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -68,51 +68,52 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-TypeScript               5 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   22.48 % 
-Markdown                 4 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   22.07 % 
-JavaScript               3 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-Other                    2 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
-Python                   1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
+Markdown                 7 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   29.78 % 
+TypeScript               4 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+JavaScript               3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Other                    3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
+Python                   1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
 
 🔥 Editors: 
-Claude Code              21 hrs 28 mins      ████████████████████████░   95.50 % 
-VS Code                  50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
-Antigravity IDE          10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+Claude Code              24 hrs 41 mins      ████████████████████████░   94.94 % 
+VS Code                  1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
+Antigravity IDE          10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Zed                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🐱‍💻 Projects: 
-dogame-absent            4 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   20.62 % 
-nexus                    3 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
-oxytechid-crm            2 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
-tasknest-heathcare-facili2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
-crema-app                1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+oxytechid-101            6 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   23.55 % 
+dogame-absent            4 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+nexus                    3 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
+tasknest-heathcare-facili2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
+crema-app                2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
 
 💻 Operating System: 
-Windows                  15 hrs 6 mins       █████████████████░░░░░░░░   67.23 % 
-WSL                      7 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   32.77 % 
+Windows                  18 hrs 27 mins      ██████████████████░░░░░░░   71.00 % 
+WSL                      7 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   29.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs (97.89%)
+⏱ AI Coding Time: 25 hrs 14 mins (97.09%)
 
-✍️ 50,913 lines written by AI, 44 lines written by hand (99.91% AI-written)
+✍️ 43,968 lines written by AI, 47 lines written by hand (99.89% AI-written)
 
-🔤 11,873,365 Input Tokens, 3,108,815 Output Tokens
+🔤 17,132,961 Input Tokens, 3,205,026 Output Tokens
 
-💵 $208.73 Estimated AI Cost This Week
+💵 $247.67 Estimated AI Cost This Week
 
-🧠 56 AI Sessions, 225 AI Prompts
+🧠 63 AI Sessions, 246 AI Prompts
 
-Opus                     51,953 lines        █████████████████████████   100.00 % 
+Opus                     46,432 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.91% of written lines came from AI
-📄 Detailed Prompter — average 1,093 characters per prompt
+🤖 AI-Driven — 99.89% of written lines came from AI
+📄 Detailed Prompter — average 913 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.11% of changed lines were hand-edited
+🚀 High AI Trust — 0.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
