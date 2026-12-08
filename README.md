@@ -68,52 +68,52 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 4 hrs 49 mins       ██████████░░░░░░░░░░░░░░░   41.53 % 
-TypeScript               2 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
-Other                    1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
-Bash                     42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
-Text                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Markdown                 4 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   33.04 % 
+TypeScript               3 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   21.15 % 
+Other                    2 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+JavaScript               58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+Bash                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 7 mins       ██████████████████████░░░   87.26 % 
-VS Code                  54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 % 
-Zed                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
-Antigravity IDE          10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+Claude Code              13 hrs 17 mins      ███████████████████████░░   92.12 % 
+VS Code                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+Zed                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
+Antigravity IDE          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🐱‍💻 Projects: 
-oxytechid-101            6 hrs 7 mins        █████████████░░░░░░░░░░░░   52.77 % 
-hermina-mcu              1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
-oxytechid-slides         46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-crema-app                45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
-dogame-absent            41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
+oxytechid-101            4 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   33.91 % 
+hermina-mcu              2 hrs 52 mins       █████░░░░░░░░░░░░░░░░░░░░   19.96 % 
+dogame-absent            1 hr 55 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.32 % 
+dogame-stock             53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+crema-app                45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
 
 💻 Operating System: 
-Windows                  10 hrs 28 mins      ███████████████████████░░   90.29 % 
-WSL                      1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+Windows                  10 hrs 28 mins      ██████████████████░░░░░░░   72.66 % 
+WSL                      3 hrs 56 mins       ███████░░░░░░░░░░░░░░░░░░   27.34 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 17 mins (88.76%)
+⏱ AI Coding Time: 13 hrs 24 mins (92.98%)
 
-✍️ 20,753 lines written by AI, 54 lines written by hand (99.74% AI-written)
+✍️ 19,147 lines written by AI, 16 lines written by hand (99.92% AI-written)
 
-🔤 10,774,325 Input Tokens, 1,527,863 Output Tokens
+🔤 11,688,229 Input Tokens, 1,570,938 Output Tokens
 
-💵 $131.24 Estimated AI Cost This Week
+💵 $137.60 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 89 AI Prompts
+🧠 34 AI Sessions, 132 AI Prompts
 
-Opus                     22,460 lines        █████████████████████████   100.00 % 
+Opus                     21,052 lines        █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📄 Detailed Prompter — average 797 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.32% of changed lines were hand-edited
+🤖 AI-Driven — 99.92% of written lines came from AI
+📄 Detailed Prompter — average 631 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
