@@ -68,50 +68,50 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-TypeScript               13 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   35.14 % 
-Markdown                 10 hrs 2 mins       ██████░░░░░░░░░░░░░░░░░░░   25.46 % 
-JavaScript               3 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
-Text                     2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
-HTML                     2 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+TypeScript               11 hrs 49 mins      ████████░░░░░░░░░░░░░░░░░   31.31 % 
+Markdown                 9 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   26.46 % 
+JavaScript               3 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Text                     2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+Other                    2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
 
 🔥 Editors: 
-Claude Code              38 hrs 53 mins      █████████████████████████   98.64 % 
-Antigravity IDE          28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
-Zed                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Claude Code              37 hrs 14 mins      █████████████████████████   98.58 % 
+Antigravity IDE          28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+Zed                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-oxytechid-101            19 hrs 8 mins       ████████████░░░░░░░░░░░░░   48.56 % 
-medica-app               3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
-nexus                    2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-dogame-absent            2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
-oxytechid-slides         1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
+oxytechid-101            15 hrs 52 mins      ██████████░░░░░░░░░░░░░░░   42.00 % 
+medica-app               2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
+hermina-mcu              2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+rifa-marketing-tools     2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+dogame-absent            2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
 
 💻 Operating System: 
-Windows                  35 hrs              ██████████████████████░░░   88.79 % 
-WSL                      4 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
+Windows                  33 hrs 20 mins      ██████████████████████░░░   88.23 % 
+WSL                      4 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 9 mins (99.32%)
+⏱ AI Coding Time: 37 hrs 31 mins (99.29%)
 
-✍️ 43,131 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 38,234 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 26,932,335 Input Tokens, 5,869,826 Output Tokens
+🔤 25,234,789 Input Tokens, 5,491,794 Output Tokens
 
-💵 $476.77 Estimated AI Cost This Week
+💵 $448.94 Estimated AI Cost This Week
 
-🧠 173 AI Sessions, 584 AI Prompts
+🧠 171 AI Sessions, 597 AI Prompts
 
-Opus                     45,136 lines        █████████████████████████   100.00 % 
+Opus                     40,119 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,388 characters per prompt
+📚 Verbose Prompter — average 3,252 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
