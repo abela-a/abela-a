@@ -68,50 +68,50 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 8 hrs 34 mins       ███████░░░░░░░░░░░░░░░░░░   27.00 % 
-TypeScript               7 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   24.28 % 
-JavaScript               3 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
-Text                     2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
-Other                    2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+Markdown                 5 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.60 % 
+TypeScript               4 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
+JavaScript               3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
+Other                    1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
+HTML                     1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
 
 🔥 Editors: 
-Claude Code              31 hrs 12 mins      █████████████████████████   98.31 % 
-Antigravity IDE          28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
-Zed                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              23 hrs 22 mins      ████████████████████████░   97.93 % 
+Antigravity IDE          28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-oxytechid-101            10 hrs 56 mins      █████████░░░░░░░░░░░░░░░░   34.49 % 
-medica-app               2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
-rifa-marketing-tools     2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
-dogame-absent            2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
-nexus                    2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+oxytechid-101            4 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+dogame-absent            3 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
+medica-app               2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+rifa-marketing-tools     2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
+oxytechid-slides         1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
 
 💻 Operating System: 
-Windows                  27 hrs 17 mins      █████████████████████░░░░   85.98 % 
-WSL                      4 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+Windows                  18 hrs 27 mins      ███████████████████░░░░░░   77.31 % 
+WSL                      5 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   22.69 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 31 hrs 28 mins (99.15%)
+⏱ AI Coding Time: 23 hrs 38 mins (99.08%)
 
-✍️ 32,158 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 22,754 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 21,284,551 Input Tokens, 4,635,487 Output Tokens
+🔤 15,467,276 Input Tokens, 3,138,833 Output Tokens
 
-💵 $379.20 Estimated AI Cost This Week
+💵 $260.34 Estimated AI Cost This Week
 
-🧠 144 AI Sessions, 538 AI Prompts
+🧠 108 AI Sessions, 406 AI Prompts
 
-Opus                     34,007 lines        █████████████████████████   100.00 % 
+Opus                     24,355 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,040 characters per prompt
+📚 Verbose Prompter — average 2,572 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
