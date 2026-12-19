@@ -60,7 +60,7 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 ### Dev Logs
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-367%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-369%20hrs%2017%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -68,52 +68,52 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 3 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   41.21 % 
-Other                    2 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
-TypeScript               59 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
-JavaScript               40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
-CSS                      34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+Markdown                 11 hrs 52 mins      █████████░░░░░░░░░░░░░░░░   36.96 % 
+Other                    4 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+JavaScript               3 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Python                   3 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+CSS                      2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 47 mins       █████████████████████████   99.33 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
-Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
-Antigravity IDE          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Claude Code              31 hrs 58 mins      █████████████████████████   99.57 % 
+VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Antigravity Desktop      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Zed                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-it-who-know-me           1 hr 34 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.85 % 
-dogame-absent            1 hr 32 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
-Claude PROD              1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
-oxytechid-slides         1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.80 % 
-hermina-mcu              57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
+it-who-know-me           10 hrs 54 mins      ████████░░░░░░░░░░░░░░░░░   33.95 % 
+oxytechid-slides         5 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
+Claude PROD              4 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
+dogame-absent            3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+tasknest-landing-page    2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
 
 💻 Operating System: 
-Windows                  7 hrs 16 mins       █████████████████████░░░░   82.34 % 
-WSL                      1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+Windows                  28 hrs 46 mins      ██████████████████████░░░   89.61 % 
+WSL                      3 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 50 mins (100.0%)
+⏱ AI Coding Time: 32 hrs 6 mins (99.97%)
 
-✍️ 7,261 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 24,983 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,798,515 Input Tokens, 1,155,413 Output Tokens
+🔤 20,034,432 Input Tokens, 3,946,996 Output Tokens
 
-💵 $94.63 Estimated AI Cost This Week
+💵 $313.63 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 137 AI Prompts
+🧠 94 AI Sessions, 469 AI Prompts
 
-Opus                     6,358 lines         █████████████████████░░░░   85.31 % 
-Sonnet                   1,095 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     23,973 lines        ████████████████████████░   95.63 % 
+Sonnet                   1,095 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,404 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 2,577 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
