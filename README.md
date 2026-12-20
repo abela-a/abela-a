@@ -68,51 +68,51 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 11 hrs 52 mins      █████████░░░░░░░░░░░░░░░░   36.96 % 
-Other                    4 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
-JavaScript               3 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
-Python                   3 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-CSS                      2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Markdown                 10 hrs 9 mins       █████████░░░░░░░░░░░░░░░░   36.89 % 
+Other                    3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
+Python                   3 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
+JavaScript               3 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+CSS                      2 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
 
 🔥 Editors: 
-Claude Code              31 hrs 58 mins      █████████████████████████   99.57 % 
-VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
-Antigravity Desktop      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
-Zed                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
-Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Claude Code              27 hrs 25 mins      █████████████████████████   99.59 % 
+VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Antigravity Desktop      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🐱‍💻 Projects: 
-it-who-know-me           10 hrs 54 mins      ████████░░░░░░░░░░░░░░░░░   33.95 % 
-oxytechid-slides         5 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
-Claude PROD              4 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
-dogame-absent            3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
-tasknest-landing-page    2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+it-who-know-me           10 hrs 54 mins      ██████████░░░░░░░░░░░░░░░   39.59 % 
+oxytechid-slides         5 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   20.14 % 
+Claude PROD              4 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
+dogame-absent            3 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
+crema-app                1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
 
 💻 Operating System: 
-Windows                  28 hrs 46 mins      ██████████████████████░░░   89.61 % 
-WSL                      3 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
+Windows                  24 hrs 21 mins      ██████████████████████░░░   88.49 % 
+WSL                      3 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 6 mins (99.97%)
+⏱ AI Coding Time: 27 hrs 31 mins (99.97%)
 
-✍️ 24,983 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 20,808 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 20,034,432 Input Tokens, 3,946,996 Output Tokens
+🔤 16,416,986 Input Tokens, 3,354,997 Output Tokens
 
-💵 $313.63 Estimated AI Cost This Week
+💵 $262.51 Estimated AI Cost This Week
 
-🧠 94 AI Sessions, 469 AI Prompts
+🧠 77 AI Sessions, 391 AI Prompts
 
-Opus                     23,973 lines        ████████████████████████░   95.63 % 
-Sonnet                   1,095 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
+Opus                     19,796 lines        ████████████████████████░   94.76 % 
+Sonnet                   1,095 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,577 characters per prompt
+📚 Verbose Prompter — average 2,691 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
