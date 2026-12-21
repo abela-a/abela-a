@@ -68,51 +68,48 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 9 hrs 53 mins       ██████████░░░░░░░░░░░░░░░   39.66 % 
-Python                   3 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
-Other                    3 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-JavaScript               3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
-Bash                     1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+Markdown                 7 hrs 24 mins       ██████████░░░░░░░░░░░░░░░   38.20 % 
+Python                   3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
+Other                    3 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+JavaScript               2 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
+Text                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
 
 🔥 Editors: 
-Claude Code              24 hrs 49 mins      █████████████████████████   99.55 % 
-VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
-Antigravity Desktop      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
-Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
-Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Claude Code              19 hrs 17 mins      █████████████████████████   99.60 % 
+VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-it-who-know-me           10 hrs 54 mins      ███████████░░░░░░░░░░░░░░   43.71 % 
-oxytechid-slides         5 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
-Claude PROD              4 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-crema-app                1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
-dogame-absent            1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
+it-who-know-me           10 hrs 54 mins      ██████████████░░░░░░░░░░░   56.27 % 
+Claude PROD              4 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
+oxytechid-slides         3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+hermes-agent             54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
+crema-app                9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
 
 💻 Operating System: 
-Windows                  23 hrs 31 mins      ████████████████████████░   94.32 % 
-WSL                      1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+Windows                  19 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 55 mins (99.97%)
+⏱ AI Coding Time: 19 hrs 21 mins (99.96%)
 
-✍️ 19,943 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 16,123 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 15,129,913 Input Tokens, 3,154,695 Output Tokens
+🔤 12,606,540 Input Tokens, 2,591,485 Output Tokens
 
-💵 $247.75 Estimated AI Cost This Week
+💵 $208.39 Estimated AI Cost This Week
 
-🧠 71 AI Sessions, 362 AI Prompts
+🧠 48 AI Sessions, 258 AI Prompts
 
-Opus                     18,968 lines        ████████████████████████░   94.54 % 
-Sonnet                   1,095 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     15,135 lines        ███████████████████████░░   93.25 % 
+Sonnet                   1,095 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,825 characters per prompt
+📚 Verbose Prompter — average 3,248 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
