@@ -117,11 +117,11 @@ Sonnet                   1,095 lines         ██░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               16 repos            ███████░░░░░░░░░░░░░░░░░░   26.23 % 
-JavaScript               16 repos            ███████░░░░░░░░░░░░░░░░░░   26.23 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-PowerShell               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
-Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+TypeScript               16 repos            ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
+JavaScript               16 repos            ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
+Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
+PowerShell               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 ```
 
 
