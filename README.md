@@ -68,48 +68,48 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Markdown                 7 hrs 24 mins       ██████████░░░░░░░░░░░░░░░   38.20 % 
-Python                   3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
-Other                    3 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-JavaScript               2 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
-Text                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+Markdown                 5 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   33.67 % 
+Python                   3 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+Other                    2 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
+JavaScript               2 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+Text                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
 
 🔥 Editors: 
-Claude Code              19 hrs 17 mins      █████████████████████████   99.60 % 
-VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
-Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Claude Code              17 hrs 24 mins      █████████████████████████   99.56 % 
+VS Code                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Hermes Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-it-who-know-me           10 hrs 54 mins      ██████████████░░░░░░░░░░░   56.27 % 
-Claude PROD              4 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
-oxytechid-slides         3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-hermes-agent             54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
-crema-app                9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+it-who-know-me           10 hrs 54 mins      ████████████████░░░░░░░░░   62.34 % 
+Claude PROD              4 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   24.59 % 
+oxytechid-slides         1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+hermes-agent             54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+crema-app                9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 
 💻 Operating System: 
-Windows                  19 hrs 22 mins      █████████████████████████   100.00 % 
+Windows                  17 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 21 mins (99.96%)
+⏱ AI Coding Time: 17 hrs 28 mins (99.95%)
 
-✍️ 16,123 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 15,477 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 12,606,540 Input Tokens, 2,591,485 Output Tokens
+🔤 11,535,425 Input Tokens, 2,441,606 Output Tokens
 
-💵 $208.39 Estimated AI Cost This Week
+💵 $196.05 Estimated AI Cost This Week
 
-🧠 48 AI Sessions, 258 AI Prompts
+🧠 44 AI Sessions, 229 AI Prompts
 
-Opus                     15,135 lines        ███████████████████████░░   93.25 % 
-Sonnet                   1,095 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+Opus                     14,487 lines        ███████████████████████░░   92.97 % 
+Sonnet                   1,095 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,248 characters per prompt
+📚 Verbose Prompter — average 3,358 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
