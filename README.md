@@ -68,51 +68,50 @@ I enjoy contributing to open-source projects, engaging in discussions, and colla
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Python                   4 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.58 % 
-Markdown                 4 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   29.07 % 
-JavaScript               2 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   19.78 % 
-Other                    58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
-HTML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
+Python                   1 hr 55 mins        █████████░░░░░░░░░░░░░░░░   35.97 % 
+Markdown                 1 hr 43 mins        ████████░░░░░░░░░░░░░░░░░   32.51 % 
+HTML                     32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+JavaScript               28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+Text                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 11 mins      █████████████████████████   99.20 % 
-VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
-Antigravity CLI          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
-Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
-Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Claude Code              5 hrs 12 mins       ████████████████████████░   97.86 % 
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+Antigravity CLI          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Zed                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 🐱‍💻 Projects: 
-it-who-know-me           12 hrs 10 mins      █████████████████████░░░░   85.12 % 
-Claude PROD              1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
-hermes-agent             23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
-it-who-know-me-010e4bfc  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
-rifa-marketing-tools     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+it-who-know-me           5 hrs 3 mins        ████████████████████████░   94.88 % 
+it-who-know-me-010e4bfc  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+rifa-marketing-tools     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+hermes-agent             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Windows                  14 hrs 18 mins      █████████████████████████   100.00 % 
+Windows                  5 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 17 mins (99.88%)
+⏱ AI Coding Time: 5 hrs 18 mins (99.69%)
 
-✍️ 14,261 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 4,542 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,545,594 Input Tokens, 2,174,087 Output Tokens
+🔤 4,083,910 Input Tokens, 817,666 Output Tokens
 
-💵 $185.95 Estimated AI Cost This Week
+💵 $78.23 Estimated AI Cost This Week
 
-🧠 45 AI Sessions, 214 AI Prompts
+🧠 29 AI Sessions, 98 AI Prompts
 
-Opus                     14,342 lines        █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     4,581 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,248 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📚 Verbose Prompter — average 3,468 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
