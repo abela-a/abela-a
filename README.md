@@ -119,11 +119,11 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               16 repos            ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
-JavaScript               16 repos            ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
-Python                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
-PowerShell               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+TypeScript               16 repos            ██████░░░░░░░░░░░░░░░░░░░   24.62 % 
+Python                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
+PowerShell               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
+Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
 ```
 
 
